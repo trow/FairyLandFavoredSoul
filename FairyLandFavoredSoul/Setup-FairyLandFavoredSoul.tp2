@@ -1,0 +1,166 @@
+BACKUP ~FairyLandFavoredSoul/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v1.02~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~FairyLandFavoredSoul/tra/schinese/gameffs.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~FairyLandFavoredSoul/lib/fl#add_kit_ee.tpa~
+
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~FairyLandFavoredSoul~
+
+//宗派可用武器(clasweap.2da)
+~FairyLandFavoredSoul 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~FairyLandFavoredSoul 0 0 0 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+                                                                   
+//宗派属性要求(abclasrq.2da)
+~FairyLandFavoredSoul 15 15 15 15 15 15~
+
+//宗派属性修正(abclsmod.2da)
+~FairyLandFavoredSoul 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~FairyLandFavoredSoul 15 15 15 15 15 15~
+
+//宗派转职要求2(abdcscrq.2da)
+~FairyLandFavoredSoul 15 15 15 15 15 15~
+
+//宗派可选阵营(alignmnt.2da)
+~FairyLandFavoredSoul 1 1 1 1 1 1 1 1 1~
+
+//宗派可转职业(dualclas.2da)
+~FairyLandFavoredSoul 1 0 1 1 0 1~
+
+//特殊能力2da位置(clabdrd)
+~FairyLandFavoredSoul\2da\clabffs.2DA~
+
+//适用种族(k_d_h)
+~K_C_H K_C_D K_C_G K_C_E K_C_HE K_C_HL K_C_HO~
+
+//禁用物品及职业类型(kitlist)
+~0x00004000 3~
+
+//高等级能力2DA文件名称(ludrd)
+~cl0~
+
+//TOB初始装备
+~* * * BAG29 * * * * * * * * * * * * * * * *~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = FairyLandFavoredSoul END
+END
+
+//被动//
+
+COPY ~FairyLandFavoredSoul/spells/ffsb1.spl~      ~override/ffsb1.spl~
+
+COPY ~FairyLandFavoredSoul/spells/ffsb2.spl~      ~override/ffsb2.spl~
+
+COPY ~FairyLandFavoredSoul/spells/ffsb3.spl~      ~override/ffsb3.spl~
+
+
+//虔心天佑者自发//
+
+//1环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#180.spl~      ~override/sppr#180.spl~
+SAY NAME1 @280108
+SAY IDENTIFIED_DESC @280118
+
+COPY ~FairyLandFavoredSoul/spells/sppr#181.spl~      ~override/sppr#181.spl~
+SAY NAME1 @281108
+SAY IDENTIFIED_DESC @281118
+
+//2环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#280.spl~      ~override/sppr#280.spl~
+SAY NAME1 @280208
+SAY UNIDENTIFIED_DESC @280218
+
+COPY ~FairyLandFavoredSoul/spells/sppr#281.spl~      ~override/sppr#281.spl~
+SAY NAME1 @281208
+SAY IDENTIFIED_DESC @281218
+
+//3环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#380.spl~      ~override/sppr#380.spl~
+SAY NAME1 @280308
+SAY UNIDENTIFIED_DESC @280318
+
+COPY ~FairyLandFavoredSoul/spells/sppr#381.spl~      ~override/sppr#381.spl~
+SAY NAME1 @281308
+SAY IDENTIFIED_DESC @281318
+
+
+//4环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#480.spl~      ~override/sppr#480.spl~
+SAY NAME1 @280408
+SAY UNIDENTIFIED_DESC @280418
+
+COPY ~FairyLandFavoredSoul/spells/sppr#481.spl~      ~override/sppr#481.spl~
+SAY NAME1 @281408
+SAY IDENTIFIED_DESC @281418
+
+
+//5环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#580.spl~      ~override/sppr#580.spl~
+SAY NAME1 @280508
+SAY UNIDENTIFIED_DESC @280518
+
+COPY ~FairyLandFavoredSoul/spells/sppr#581.spl~      ~override/sppr#581.spl~
+SAY NAME1 @281508
+SAY IDENTIFIED_DESC @281518
+
+
+//6环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#680.spl~      ~override/sppr#680.spl~
+SAY NAME1 @280608
+SAY UNIDENTIFIED_DESC @280618
+
+COPY ~FairyLandFavoredSoul/spells/sppr#681.spl~      ~override/sppr#681.spl~
+SAY NAME1 @281608
+SAY IDENTIFIED_DESC @281618
+
+
+//7环//
+
+COPY ~FairyLandFavoredSoul/spells/sppr#780.spl~      ~override/sppr#780.spl~
+SAY NAME1 @280708
+SAY UNIDENTIFIED_DESC @280718
+
+COPY ~FairyLandFavoredSoul/spells/sppr#781.spl~      ~override/sppr#781.spl~
+SAY NAME1 @281708
+SAY IDENTIFIED_DESC @281718
+
+COPY ~FairyLandFavoredSoul/spells/sppr#782.spl~      ~override/sppr#782.spl~
+SAY NAME1 @281709
+SAY IDENTIFIED_DESC @281719
+
+
+//杂项//
+
+COPY ~FairyLandFavoredSoul/2da~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
